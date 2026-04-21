@@ -1,0 +1,311 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+    box-shadow: 2px 2px 2px rgb(124, 123, 123)
+}
+
+.logo {
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  margin-left: 25px;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('architect.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-left: 35px;
+  margin-right: 35px;
+
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4); /* opacity for overlay */
+}
+
+.hero h1 {
+  position: relative;
+  color: white;
+  font-size: 45px;
+  letter-spacing: 2px;
+}
+
+.hero span {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 10px 15px;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* Projects Section */
+.title {
+  margin: 50px 50px 10px;
+  font-size: 30px;
+}
+
+.line {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 20px 50px 40px;
+}
+
+.image-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0 50px 40px;
+}
+
+.image {
+  flex: 1 1 calc(25% - 15px);
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.image h2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+/* About Section */
+.about-title {
+  margin: 50px 50px 10px;
+  font-size: 35px;
+}
+
+.paragraph {
+  max-width: 90%;
+  margin: 0 auto 40px;
+  text-align: justify;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Team Section */
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 0 60px 60px;
+}
+
+.member img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.member h3 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.member .role {
+  color: gray;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.member button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.member button:hover {
+  background: #bbb;
+}
+
+/* Contact Section */
+.contact-paragraph {
+ margin-left: 35px;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc; /* 👈 line ki jagah box border */
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 15px;
+  margin-left: 35px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: black;  /* 👈 focus pe black border */
+}
+
+
+
+
+.contact-form button {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  margin-left: 35px;
+}
+
+.contact-form button:hover {
+  background: #444;
+}
+
+/* Map */
+.map {
+  background-image: url('map2.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  margin-top: 40px;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+/* Footer */
+footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-top: 15px;
+}
+
+
+
+/* ======== Responsive Media Queries ======== */
+
+/* 1. Tablets (768px and below) */
+@media (max-width: 768px) {
+  nav {
+    padding: 10px 20px;
+  }
+  
+  .hero {
+    height: 500px;
+    margin: 0 10px; /* Margins kam kar diye */
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .image {
+    flex: 1 1 calc(50% - 15px); /* Ek line mein 2 images */
+  }
+
+  .image-row, .team {
+    padding: 0 20px 40px;
+  }
+
+  .title, .line, .about-title {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+/* 2. Mobile (iPhone/Android - 480px and below) */
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column; /* Logo upar, links niche */
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .menu a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+
+  .hero {
+    height: 350px;
+    margin: 0; /* Mobile par full width */
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .image {
+    flex: 1 1 100%; /* Ek line mein sirf 1 image */
+  }
+
+  .image-row {
+    padding: 0 15px 30px;
+  }
+
+  .paragraph {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .team {
+    grid-template-columns: 1fr; /* Team members ek ke niche ek */
+    padding: 0 15px 40px;
+  }
+
+  /* Form alignment fix */
+  .contact-form form {
+    padding-right: 35px; /* Input ko balance karne ke liye */
+  }
+
+  .contact-form input, 
+  .contact-form button {
+    margin-left: 15px; /* Left margin kam kar di */
+    width: calc(100% - 15px);
+  }
+
+  .map {
+    height: 300px;
+    margin: 20px 0 0; /* Full width map */
+  }
+}
